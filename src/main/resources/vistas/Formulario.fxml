@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="solidmarkett.controlador.FormularioController"
+      spacing="14" styleClass="formulario">
+   <padding>
+      <Insets top="20" right="24" bottom="20" left="24"/>
+   </padding>
+   <children>
+      <GridPane hgap="12" vgap="10">
+         <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" minWidth="170"/>
+            <ColumnConstraints hgrow="ALWAYS" minWidth="320"/>
+         </columnConstraints>
+         <children>
+            <Label text="Código" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="campoCodigo" promptText="SM-0001" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Cliente" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <HBox spacing="8" alignment="CENTER_LEFT" GridPane.rowIndex="1" GridPane.columnIndex="1">
+               <children>
+                  <ComboBox fx:id="comboCliente" promptText="Elige un cliente" prefWidth="230.0"/>
+                  <Button text="Nuevo cliente" onAction="#nuevoCliente" styleClass="boton-secundario"/>
+               </children>
+            </HBox>
+
+            <Label text="Fecha de entrega" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <DatePicker fx:id="campoFecha" promptText="Elige una fecha" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            <Label text="Estado" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="comboEstado" prefWidth="230.0" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+            <Label text="Tipo" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="comboTipo" promptText="Elige un tipo" prefWidth="230.0"
+                      GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+            <Label text="Pares (1 a 30)" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+            <TextField fx:id="campoPares" promptText="Ej: 2" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+         </children>
+      </GridPane>
+
+      <GridPane hgap="12" vgap="10" styleClass="seccion-tipo">
+         <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" minWidth="170"/>
+            <ColumnConstraints hgrow="ALWAYS" minWidth="320"/>
+         </columnConstraints>
+         <children>
+            <Label text="¿Con diseño personalizado? (Personalizadas)" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="comboDiseno" prefWidth="120.0" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Amortiguación (Running)" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="comboAmortiguacion" prefWidth="160.0" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Modelo (Urbanas)" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <ComboBox fx:id="comboModelo" prefWidth="160.0" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+         </children>
+      </GridPane>
+
+      <Label fx:id="mensajeError" styleClass="mensaje-error" wrapText="true" maxWidth="Infinity"/>
+
+      <HBox alignment="CENTER_RIGHT" spacing="10">
+         <children>
+            <Button text="Cancelar" onAction="#cancelar" cancelButton="true" styleClass="boton-secundario"/>
+            <Button text="Guardar" onAction="#guardar" defaultButton="true" styleClass="boton-principal"/>
+         </children>
+      </HBox>
+   </children>
+</VBox>

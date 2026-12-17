@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="solidmarkett.controlador.PrincipalController" styleClass="raiz">
+   <top>
+      <VBox spacing="12" styleClass="cabecera">
+         <padding>
+            <Insets top="18" right="20" bottom="14" left="20"/>
+         </padding>
+         <children>
+            <Label text="solidmarkett" styleClass="titulo"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+               <children>
+                  <TextField fx:id="campoBusqueda" promptText="Buscar por código o nombre del cliente"
+                             HBox.hgrow="ALWAYS" maxWidth="Infinity"/>
+                  <ComboBox fx:id="filtroTipo" prefWidth="150.0"/>
+                  <Button text="Nuevo pedido" onAction="#nuevoPedido" styleClass="boton-principal"/>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </top>
+   <center>
+      <TableView fx:id="tabla">
+         <columns>
+            <TableColumn fx:id="colCodigo" prefWidth="110.0" text="Código"/>
+            <TableColumn fx:id="colTipo" prefWidth="130.0" text="Tipo"/>
+            <TableColumn fx:id="colCliente" prefWidth="200.0" text="Cliente"/>
+            <TableColumn fx:id="colEntrega" prefWidth="120.0" text="Entrega"/>
+            <TableColumn fx:id="colEstado" prefWidth="170.0" text="Estado"/>
+            <TableColumn fx:id="colValor" prefWidth="130.0" text="Valor"/>
+         </columns>
+         <placeholder>
+            <Label text="No hay pedidos que mostrar."/>
+         </placeholder>
+      </TableView>
+   </center>
+   <bottom>
+      <HBox spacing="10" alignment="CENTER_LEFT" styleClass="pie">
+         <padding>
+            <Insets top="10" right="20" bottom="12" left="20"/>
+         </padding>
+         <children>
+            <Label fx:id="indicadores" styleClass="indicadores" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+            <Button fx:id="botonEditar" text="Editar" onAction="#editarPedido"
+                    styleClass="boton-secundario"/>
+            <Button fx:id="botonEliminar" text="Eliminar" onAction="#eliminarPedido"
+                    styleClass="boton-peligro"/>
+         </children>
+      </HBox>
+   </bottom>
+</BorderPane>

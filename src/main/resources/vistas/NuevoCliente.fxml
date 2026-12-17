@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="solidmarkett.controlador.NuevoClienteController"
+      spacing="14" styleClass="formulario">
+   <padding>
+      <Insets top="20" right="24" bottom="20" left="24"/>
+   </padding>
+   <children>
+      <Label text="Nuevo cliente" styleClass="subtitulo"/>
+      <GridPane hgap="12" vgap="10">
+         <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" minWidth="90"/>
+            <ColumnConstraints hgrow="ALWAYS" minWidth="260"/>
+         </columnConstraints>
+         <children>
+            <Label text="Nombre" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="campoNombre" promptText="Ej: Camila Soto" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label text="Teléfono" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="campoTelefono" promptText="Ej: +56912345678" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+         </children>
+      </GridPane>
+      <Label fx:id="mensajeError" styleClass="mensaje-error" wrapText="true" maxWidth="Infinity"/>
+      <HBox alignment="CENTER_RIGHT" spacing="10">
+         <children>
+            <Button text="Cancelar" onAction="#cancelar" cancelButton="true" styleClass="boton-secundario"/>
+            <Button text="Guardar cliente" onAction="#guardar" defaultButton="true" styleClass="boton-principal"/>
+         </children>
+      </HBox>
+   </children>
+</VBox>
