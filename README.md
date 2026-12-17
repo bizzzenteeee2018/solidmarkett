@@ -46,7 +46,7 @@ Todo pedido nuevo se registra en Recibido.
 
 No aplica.
 
-## Requisitos cubiertos
+requisitos considerados 
 
  Requisito
  C1 Clase abstracta con subtipos y datos propios  `Pedido` (abstracta y sellada); `Personalizadas`, `Running`, `Urbanas` 
