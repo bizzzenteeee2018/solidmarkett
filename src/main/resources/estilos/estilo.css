@@ -1,0 +1,116 @@
+.raiz {
+    -fx-background-color: #f4f4f6;
+    -fx-font-size: 13px;
+}
+
+.formulario {
+    -fx-background-color: #f4f4f6;
+}
+
+.cabecera {
+    -fx-background-color: #1f1f26;
+}
+
+.pie {
+    -fx-background-color: #e7e7ec;
+}
+
+.titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.subtitulo {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f1f26;
+}
+
+.indicadores {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f1f26;
+}
+
+.mensaje-error {
+    -fx-text-fill: #b3261e;
+    -fx-font-weight: bold;
+}
+
+.seccion-tipo {
+    -fx-background-color: #e9e9ef;
+    -fx-background-radius: 10;
+    -fx-padding: 12;
+}
+
+.boton-principal {
+    -fx-background-color: #ff6b35;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.boton-principal:hover {
+    -fx-background-color: #e85a25;
+}
+
+.boton-secundario {
+    -fx-background-color: #d5d7de;
+    -fx-text-fill: #1f1f26;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.boton-secundario:hover {
+    -fx-background-color: #c4c7d0;
+}
+
+.boton-peligro {
+    -fx-background-color: #f7c6c6;
+    -fx-text-fill: #7a1f1f;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #f0a9a9;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2c2c36;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell.fila-recibido > .table-cell {
+    -fx-background-color: #e3ecff;
+}
+
+.table-row-cell.fila-en_produccion > .table-cell {
+    -fx-background-color: #fff1cc;
+}
+
+.table-row-cell.fila-listo_para_retiro > .table-cell {
+    -fx-background-color: #d9f5e3;
+}
+
+.table-row-cell.fila-entregado > .table-cell {
+    -fx-background-color: #e6e6e6;
+    -fx-text-fill: #666666;
+}
+
+.table-row-cell.fila-recibido:selected > .table-cell,
+.table-row-cell.fila-en_produccion:selected > .table-cell,
+.table-row-cell.fila-listo_para_retiro:selected > .table-cell,
+.table-row-cell.fila-entregado:selected > .table-cell {
+    -fx-background-color: #ff6b35;
+    -fx-text-fill: #ffffff;
+}
